@@ -38,6 +38,7 @@ I want to have a finite list I can rely on when listing available languages for 
 ## Installation
 
 - [Using V installer](#using-v-installer)
+- [Using Github](#using-github)
 
 ### Using V installer
 
@@ -45,6 +46,14 @@ Run this command at the root of your project:
 
 ```bash
 v install khalyomede.lang
+```
+
+### Using github
+
+Run this command at the root of your project:
+
+```bash
+v install https://github.com/khalyomede/lang
 ```
 
 ## Examples
